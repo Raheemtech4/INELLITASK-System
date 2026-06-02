@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "198033717628",
+    "firebase_url": "https://intellitasksystem-default-rtdb.firebaseio.com",
+    "project_id": "intellitasksystem",
+    "storage_bucket": "intellitasksystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198033717628:android:590f3299075313e864ccf9",
+        "android_client_info": {
+          "package_name": "com.example.intellitasksystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN8NY1s-M3MejHGF-mRyn7KtVLz2jJtOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

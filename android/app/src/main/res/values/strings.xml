@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_notification_channel_id">fcm_high_importance_channel</string>
+    <string name="default_notification_channel_name">IntelliTask Push Notifications</string>
+    <string name="default_notification_channel_description">General push notifications delivered through Firebase Cloud Messaging.</string>
+    <string name="voice_service_channel_name">Task Voice Reminders</string>
+    <string name="voice_service_channel_description">Speaks task reminders when due even if app is not open.</string>
+    <string name="voice_service_notification_title">Task reminder in progress</string>
+</resources>
